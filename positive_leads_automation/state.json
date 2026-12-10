@@ -295,6 +295,7 @@
 "lbmarie@zohomail.eu",
 "lea.bachewiig@investisseur-immo.fr",
 "leland@highlandrc.com",
+"leo@sisloc.com",
 "leonardo@scorpioncircle.com",
 "leonardobernardi@bubbledeck.com.br",
 "leoplawyer1@terra.com.br",
@@ -404,8 +405,10 @@
 "patrick@delarive.com",
 "paul.vandenberghe@orange.fr",
 "paul_nugent@outlook.com",
+"paula@arquiteturanacional.com.br",
 "paulo.fernandes@grupoicf.com.br",
 "paulo.martins@targetdata.com.br",
+"paulo@vivendarealty.com",
 "paxton@mosaiclanddevelopment.com",
 "pdemallie@designprofessionalsinc.com",
 "pedro.amaraljorge@omip.pt",
@@ -867,7 +870,38 @@
 "subject": "Re: Portfolio 22: residential rezoning approved"
 }
 },
-"b2b_pending": {},
+"b2b_pending": {
+"paula@arquiteturanacional.com.br": {
+"reply_to_id": "6b1a1670dd136591a52b1c79",
+"eaccount": "thibaut@hq.landquire.org",
+"wid": "6a3179f64517eb5ecd7c1642",
+"subject": "Retorno",
+"email": "paula@arquiteturanacional.com.br",
+"reply_text": "Oi, Thibaut, tudo bem?\n\nMe chamo Paula, sou sócia do Eduardo, da Arquitetura Nacional. Ele me\nencaminhou um email seu e estou escrevendo pra entender melhor como\nfunciona o seu trabalho.\n\nComo podemos fazer?\n\nAbraço!\n\n*Sócia Fundadora *\n+55 (51) 998780544 <+55%2051%2099878-0544>\n\narquiteturanacional.com.br\n\n@arquiteturanacional <https://www.instagram.com/arquiteturanacional/>\n",
+"contact_id": "aNBSnDgE25RaeitHdTot",
+"tries": 1
+},
+"leo@sisloc.com": {
+"reply_to_id": "6b1a15f4dd136591a52b034b",
+"eaccount": "john.davis@connect.havenstbase.com",
+"wid": "6a3179f64517eb5ecd7c1642",
+"subject": "Re: terreno americano",
+"email": "leo@sisloc.com",
+"reply_text": "\nSend me\n\nEnviado do meu iPhone\n\nEm 30/11/2026, à(s) 08:43, John Davis <john.davis@connect.havenstbase.com> escreveu:\n\n﻿\nGeralmente, você não recebe emails de john.davis@connect.havenstbase.com. Saiba por que isso é importante<https://aka.ms/LearnAboutSenderIdentification>\nLeo, retomando rapidamente.\n\nDesde 2021, acompanhamos mais de 400 investidores em mais de 300 projetos de terrenos nos Estados Unidos. Cada projeto segue o mesmo modelo: aquisição fora do mercado, urbanização e revenda às construtoras.\n\nSe a diversificação para o mercado imobiliário americano está nos seus planos, terei prazer em enviar nossos documentos e um exemplo de projeto aberto para captação.\n\nDe qualquer forma, obrigado pelo seu tempo.\n\nAtenciosamente,\nJohn Davis\nLandQuire\n\nOn Fri, Nov 27, 2026 at 11:56 AM John Davis <john.davis@connect.havenstbase.com> wrote:\n\nLeo, desde 2021 acompanhamos mais de 400 investidores em mais de 300 projetos de terrenos nos Estados Unidos, com 100% de sucesso nas aprovações de urbanização.\n\nO modelo é sempre o mesmo: compramos o terreno fora do mercado, obtemos as aprovações e depois revendemos às construtoras nacionais. É a fase em que a criação de valor é maior. A maioria dos investidores chega depois, quando as rentabilidades já estão comprimidas.\n\nSPV estruturados, saídas definidas em 18 a 36 meses, ticket de entrada a partir de 100k USD.\n\nQuer que lhe envie um exemplo de projeto concreto: o terreno, as aprovações obtidas, o calendário de saída e a rentabilidade alvo?\n\nAtenciosamente,\nJohn Davis\nLandQuire\n",
+"contact_id": "OZmkiJRNu85KFU0FNvpL",
+"tries": 1
+},
+"paulo@vivendarealty.com": {
+"reply_to_id": "6b1a15ccdd136591a52afdbf",
+"eaccount": "lindasmith@connect.havenstteam.com",
+"wid": "6a3179f64517eb5ecd7c1642",
+"subject": "Re: terreno americano",
+"email": "paulo@vivendarealty.com",
+"reply_text": "Sim, tenho interesse de conhecer um caso concreto.\n\n[Vivenda Realty]\nPaulo Humberto\nDIRETOR EXECUTIVO\n+55 62 98156 0063 | +55 62 3931 0063 | vivendarealty.com\nAv. Jamel Cecílio, 2929, Brookfield Towers, Torre Office, Salas 1806/1807, Jardim Goiás, Goiânia-GO, 74810-100\n\nEm 2 de dez. de 2026, à(s) 09:19, Linda Smith <lindasmith@connect.havenstteam.com> escreveu:\n\nPaulo, desde 2021 acompanhamos mais de 400 investidores em mais de 300 projetos de terrenos nos Estados Unidos, com 100% de sucesso nas aprovações de urbanização.\n\nO modelo é sempre o mesmo: compramos o terreno fora do mercado, obtemos as aprovações e depois revendemos às construtoras nacionais. É a fase em que a criação de valor é maior. A maioria dos investidores chega depois, quando as rentabilidades já estão comprimidas.\n\nSPV estruturados, saídas definidas em 18 a 36 meses, ticket de entrada a partir de 100k USD.\n\nQuer que lhe envie um exemplo de projeto concreto: o terreno, as aprovações obtidas, o calendário de saída e a rentabilidade alvo?\n\nAtenciosamente,\nLinda Smith\nLandQuire\n\n",
+"contact_id": "bDH1iXgc5SeMId313pn3",
+"tries": 1
+}
+},
 "us_rr": 1,
 "handoff_retry": {}
 }
