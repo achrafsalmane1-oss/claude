@@ -1,0 +1,257 @@
+{
+ "note": "39 LandQuire B2C inboxes moved to the B2B workspace on 2026-12-15 to add sending capacity; move back to B2C (6a4645cc305ead1e2243e94f) on Fri 2026-12-18 and re-attach to their b2c_campaigns. Move API: POST /account/move-workspace {ids, workspace_id: <from>, to_workspace_id: <to>}.",
+ "b2b_workspace": "6a3179f64517eb5ecd7c1642",
+ "b2c_workspace": "6a4645cc305ead1e2243e94f",
+ "b2b_campaign_used": "6b201d885ac6e07659a95c3c",
+ "inboxes": {
+  "6a46245ef5b2f2c70f6b38e3": {
+   "email": "thibau@explorelandquire.info",
+   "provider": "GOOGLE_WORKSPACE",
+   "b2c_campaigns": [
+    "6acf462686b81866dd2a3cc0",
+    "6acf46264ca93c3daa1494e8",
+    "6acf46255d9d8698e6ca8424",
+    "6acf46254ca93c3daa1494e7",
+    "6ab4de3261d3042fc3cb0ba9",
+    "6ab4de3129d20216f6c95fd5",
+    "6ab4de30d4d852b3852c098d",
+    "6ab4de2fd4d852b3852c098c",
+    "6ab4de2ebad4d9dd62e4dd86",
+    "6ab4de2d29d20216f6c95fd4",
+    "6aa7c4829bbc6f16b2bafbc2",
+    "6aa7c481e993647eccee6bc8",
+    "6aa7c4808f50e013829593e8",
+    "6aa7c47f6ec7914599eeb682",
+    "6a6bbe8e208ac436a969132f",
+    "6a6bbbf72fbda3646f5be0a9",
+    "6a6bb7c0a1f36b9ace967d0e",
+    "6a6bb29507354fe4546ac8cf",
+    "6a5f5e209b872335dfa468e0",
+    "6a5f5e1ec9a8b1c1cad26652",
+    "6a5f5e1bd43510838e9a5075",
+    "6a5f5e189b872335dfa468de",
+    "6a5f56ecb01e49451181b233",
+    "6a5f56eafd13005106f41cde",
+    "6a5f56e8fd13005106f41cdd",
+    "6a5f550ec9a8b1c1cad26441"
+   ]
+  },
+  "6a4624b33c8bc15197e8b2b1": {
+   "email": "thibautg@landquireofficial.info",
+   "provider": "GOOGLE_WORKSPACE",
+   "b2c_campaigns": [
+    "6acf462686b81866dd2a3cc0",
+    "6acf46264ca93c3daa1494e8",
+    "6acf46255d9d8698e6ca8424",
+    "6acf46254ca93c3daa1494e7",
+    "6ab4de3261d3042fc3cb0ba9",
+    "6ab4de3129d20216f6c95fd5",
+    "6ab4de30d4d852b3852c098d",
+    "6ab4de2fd4d852b3852c098c",
+    "6ab4de2ebad4d9dd62e4dd86",
+    "6ab4de2d29d20216f6c95fd4",
+    "6aa7c4829bbc6f16b2bafbc2",
+    "6aa7c481e993647eccee6bc8",
+    "6aa7c4808f50e013829593e8",
+    "6aa7c47f6ec7914599eeb682",
+    "6a6bbe8e208ac436a969132f",
+    "6a6bbbf72fbda3646f5be0a9",
+    "6a6bb7c0a1f36b9ace967d0e",
+    "6a6bb29507354fe4546ac8cf",
+    "6a5f5e209b872335dfa468e0",
+    "6a5f5e1ec9a8b1c1cad26652",
+    "6a5f5e1bd43510838e9a5075",
+    "6a5f5e189b872335dfa468de",
+    "6a5f56ecb01e49451181b233",
+    "6a5f56eafd13005106f41cde",
+    "6a5f56e8fd13005106f41cdd",
+    "6a5f550ec9a8b1c1cad26441"
+   ]
+  },
+  "6afad201bdc91ed2d46ff738": {
+   "email": "oakmontfocused@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaef6ae0f540d6d3c6ea32": {
+   "email": "thibault_l_gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaef7f89e2935863412c06": {
+   "email": "thibault.k.gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaef936e00f656f851f07d": {
+   "email": "tagueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaef98af5fb925a9d56271": {
+   "email": "thibaultr_gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaefa79f5a8b21642909a8": {
+   "email": "thibault.rgueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaefac9f5a8b2164290d91": {
+   "email": "te.gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaefb681a7867e7242a0c9": {
+   "email": "tb.gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaefbf11cc2c638b982ae4": {
+   "email": "gueant_thibault@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaefc097fb4897b109063e": {
+   "email": "thibaultg_gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaefcd89e2935863412c12": {
+   "email": "tp.gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaefd681a7867e7242a12f": {
+   "email": "thibault.gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaefd645b8477ff4ac6c81": {
+   "email": "thibaultm_gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaefe08a73d55c0b4c1f9a": {
+   "email": "thibault.n.gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaefea11dbc6d3a01aba8d": {
+   "email": "thibaultc_gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaefeb6e00f656f851f543": {
+   "email": "thibault_g_gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaeff489e2935863412c1f": {
+   "email": "thibault_b_gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf0016e00f656f851f54d": {
+   "email": "thibaultl.gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf0019f5a8b2164290e1a": {
+   "email": "thibaultcgueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf0096e00f656f851f551": {
+   "email": "thibault.ggueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf0148a73d55c0b4c1faa": {
+   "email": "thibaulta.gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf01811cc2c638b982b09": {
+   "email": "thibault.ngueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf01f9189288e93e47a81": {
+   "email": "gueantthibault@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf02a11dbc6d3a01ac27d": {
+   "email": "thibault_w_gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf02b6e00f656f851f55f": {
+   "email": "thibault.d.gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf03389e2935863412c3d": {
+   "email": "tgueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf03e97fb4897b109066c": {
+   "email": "tlgueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf0438a73d55c0b4c1fb8": {
+   "email": "thibaultjgueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf04811cc2c638b982b22": {
+   "email": "thibault_a_gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf053bdc91ed2d4704ae6": {
+   "email": "thibaultw_gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf059a95ae703eeb39e4a": {
+   "email": "t.m.gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf05f81a7867e7242a166": {
+   "email": "thibault_j_gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf066e0f540d6d3c6eada": {
+   "email": "thibault.a.gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf06eaf5fb925a9d56723": {
+   "email": "twgueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf073bdc91ed2d4704af3": {
+   "email": "t.g.gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf07c8a73d55c0b4c1fd0": {
+   "email": "thibault.kgueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  },
+  "6afaf08ae0f540d6d3c6eae5": {
+   "email": "thibault_h_gueant@golandquire.com",
+   "provider": "MICROSOFT365",
+   "b2c_campaigns": []
+  }
+ }
+}
