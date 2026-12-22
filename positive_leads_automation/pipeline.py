@@ -72,10 +72,12 @@ EN = [("Mathieu", "NSXvGpjwu2kq3I6bhCO5"), ("PierreR", "fSr7OAL4VXxZIngOL7Ey"),
 ES = [("Carlos", "fQjewvPSzRh3ui2ZCf2W")]
 POOLS = {"FR": FR, "PT": BR, "EN": EN, "ES": ES}
 
-# US desk: every positive coming from an EN campaign is handled by Kevin and
-# Sophie, alternating. The index lives in state.json so the rotation survives
-# across runs instead of restarting at Kevin every time.
-US_POOL = [("Kevin", "7l60QOUa5c2EvVr96frH"), ("Sophie", "PIudlTQkBqQCWJ2bVL0l")]
+# US desk: every B2B positive coming from an EN campaign goes to Sophie Plummer,
+# Paul Georges and Pierre Rizk in rotation (LandQuire request, Dec 2026; Kevin
+# no longer in the rotation). The index lives in state.json so the rotation
+# survives across runs. B2C is not routed here: it keeps its assigned agent.
+US_POOL = [("Sophie", "PIudlTQkBqQCWJ2bVL0l"), ("PaulG", "Qw0kNzYf8z7wB8ACQEWZ"),
+           ("PierreR", "fSr7OAL4VXxZIngOL7Ey")]
 
 # LandQuire dispositions campaigns (selling the land / MH-RV / SFR projects to
 # buyers). Positives from these go to Christopher Garcia, who runs dispositions,
@@ -812,12 +814,9 @@ def main():
         else:
             # ---- B2C: do NOTHING in GHL. Forward the reply to Thibaut + agent. ----
             contact_id, owner = ghl_lookup(l["email"])
-            agent_email = users.get(owner) or ""
-            if is_us(lang):
-                us_name, us_id = us_agent(state)
-                agent_email = users.get(us_id, "") or agent_email
-                if contact_id and not owner:      # never steal an existing owner
-                    ghl_upsert({"locationId": LOC, "email": l["email"], "assignedTo": us_id})
+            # B2C keeps the agent already assigned in GHL, whatever the language
+            # (LandQuire request, Dec 2026): no US-desk override, no reassignment.
+            agent_email = users.get(owner) or UID2EMAIL.get(owner, "") or ""
             head = ("[Investisseur LandQuire — réponse à reprendre en main]"
                     if l.get("label") == "INVESTOR_LQ"
                     else "[Réponse positive B2C — à reprendre en main]")
